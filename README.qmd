@@ -35,7 +35,7 @@ from IPython.display import Markdown
 plt.rcParams.update({"figure.figsize": (9, 4.5), "axes.spines.top": False,
                      "axes.spines.right": False, "axes.grid": True, "grid.alpha": 0.3})
 
-sp = pd.read_csv("data/sp500_shiller.csv", parse_dates=["Date"]).set_index("Date")
+sp = pd.read_csv("sp500_shiller.csv", parse_dates=["Date"]).set_index("Date")
 sp = sp.rename(columns={"Long Interest Rate": "rate", "Real Price": "real_price",
                         "Real Dividend": "real_div", "PE10": "cape"})
 
